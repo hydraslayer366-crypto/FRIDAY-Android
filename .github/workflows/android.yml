@@ -19,8 +19,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-
       - name: Install Android SDK packages
         run: |
               export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin
